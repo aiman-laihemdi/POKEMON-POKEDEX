@@ -1,0 +1,44 @@
+.pokeball {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 10px solid #363636;
+
+    border-radius: 50%;
+    width: 100px;
+
+    position: relative;
+}
+
+.half-circle-down {
+    width: 80px;
+    height: 30px;
+    border: 10px solid #363636;
+    border-bottom: none;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    transform: translateY(-1px);
+}
+
+.half-circle-up {
+    width: 80px;
+    height: 30px;
+    border: 10px solid #363636;
+    border-top: none;
+    border-radius:  50%;
+    transform: translateY(1px);
+}
+
+.pokeball-button {
+    position: absolute;
+    top: 3.6%;
+    left: 17.5%;
+    transform: translate(-50%, -50%);
+
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 8px solid #333;
+    cursor: pointer;
+}
