@@ -6,24 +6,43 @@
     <title>Pokedex</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./css/pokeball-style.css">
+    <link rel="stylesheet" href="./css/color.css">
     <script defer src="./script.js"></script>
 </head>
-<body>
+<body onload="init()">
 
     <header>
-        <section class="poke-icon">
-            <div class="pokeball">
-                <div class="half-circle-down"></div>
-                <div class="half-circle-up"></div>
+        <img class="arrow-img" src="./assets/icon/arrow-left-solid-full.svg" alt="back arrow">
+        <section class="pokeball">
+            <div class="poke-symbol">
+                <div class="poke-inner">
+                    <div class="poke-button">
+                        <div class="poke-button-inner">
+                            <img class="img-bars" src="./assets/icon/bars-solid-full.svg" alt="menu-bars">
+                        </div>
+                    </div>
+                </div>
             </div>
-            <span>
-                <button class="pokeball-button"></button>
-            </span>
         </section>
     </header>
 
     <main>
+        <section class="head-content">
+            <h1 id="HEADLINE">Pokedex</h1>
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search Pokémon..."
+                >
+            </div>
+        </section>
 
+        <div id="pokedexContainer" class="pokedexContainer"></div>
+
+        <button onclick="loadMorePokemon()" id="loadMoreBtn">
+            Mehr Pokémon laden
+        </button>
     </main>
 
     <footer>

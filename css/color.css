@@ -1,0 +1,199 @@
+:root {
+    /* Normal */
+    --normal: #A8A77A;
+    --normal-bg: #E8E8D0;
+    --normal-text: #5C5C3D;
+
+    /* Fire */
+    --fire: #EE8130;
+    --fire-bg: #FDD9B5;
+    --fire-text: #9C3F08;
+
+    /* Water */
+    --water: #6390F0;
+    --water-bg: #D1E0FF;
+    --water-text: #17469C;
+
+    /* Electric */
+    --electric: #F7D02C;
+    --electric-bg: #FFF2A6;
+    --electric-text: #806600;
+
+    /* Grass */
+    --grass: #7AC74C;
+    --grass-bg: #D5F2C2;
+    --grass-text: #356B1D;
+
+    /* Ice */
+    --ice: #96D9D6;
+    --ice-bg: #D8F5F3;
+    --ice-text: #397B78;
+
+    /* Fighting */
+    --fighting: #C22E28;
+    --fighting-bg: #F5C2BF;
+    --fighting-text: #7D1713;
+
+    /* Poison */
+    --poison: #A33EA1;
+    --poison-bg: #E8C8E7;
+    --poison-text: #652463;
+
+    /* Ground */
+    --ground: #E2BF65;
+    --ground-bg: #F5E8BE;
+    --ground-text: #80621B;
+
+    /* Flying */
+    --flying: #A98FF3;
+    --flying-bg: #E2D9FC;
+    --flying-text: #58409B;
+
+    /* Psychic */
+    --psychic: #F95587;
+    --psychic-bg: #FFD0DF;
+    --psychic-text: #A51E4C;
+
+    /* Bug */
+    --bug: #A6B91A;
+    --bug-bg: #E8EFB8;
+    --bug-text: #59630A;
+
+    /* Rock */
+    --rock: #B6A136;
+    --rock-bg: #EAE2B8;
+    --rock-text: #6F6018;
+
+    /* Ghost */
+    --ghost: #735797;
+    --ghost-bg: #D9CBEA;
+    --ghost-text: #483367;
+
+    /* Dragon */
+    --dragon: #6F35FC;
+    --dragon-bg: #D8C8FF;
+    --dragon-text: #4215A6;
+
+    /* Dark */
+    --dark: #705746;
+    --dark-bg: #D8CCC4;
+    --dark-text: #423126;
+
+    /* Steel */
+    --steel: #B7B7CE;
+    --steel-bg: #E5E5EF;
+    --steel-text: #55556D;
+
+    /* Fairy */
+    --fairy: #D685AD;
+    --fairy-bg: #F5D4E5;
+    --fairy-text: #91466B;
+}
+
+.pokemon-normal {
+    background-color: var(--normal-bg);
+    color: var(--normal-text);
+    border: 2px solid var(--normal);
+}
+
+.pokemon-fire {
+    background-color: var(--fire-bg);
+    color: var(--fire-text);
+    border: 2px solid var(--fire);
+}
+
+.pokemon-water {
+    background-color: var(--water-bg);
+    color: var(--water-text);
+    border: 2px solid var(--water);
+}
+
+.pokemon-electric {
+    background-color: var(--electric-bg);
+    color: var(--electric-text);
+    border: 2px solid var(--electric);
+}
+
+.pokemon-grass {
+    background-color: var(--grass-bg);
+    color: var(--grass-text);
+    border: 2px solid var(--grass);
+}
+
+.pokemon-ice {
+    background-color: var(--ice-bg);
+    color: var(--ice-text);
+    border: 2px solid var(--ice);
+}
+
+.pokemon-fighting {
+    background-color: var(--fighting-bg);
+    color: var(--fighting-text);
+    border: 2px solid var(--fighting);
+}
+
+.pokemon-poison {
+    background-color: var(--poison-bg);
+    color: var(--poison-text);
+    border: 2px solid var(--poison);
+}
+
+.pokemon-ground {
+    background-color: var(--ground-bg);
+    color: var(--ground-text);
+    border: 2px solid var(--ground);
+}
+
+.pokemon-flying {
+    background-color: var(--flying-bg);
+    color: var(--flying-text);
+    border: 2px solid var(--flying);
+}
+
+.pokemon-psychic {
+    background-color: var(--psychic-bg);
+    color: var(--psychic-text);
+    border: 2px solid var(--psychic);
+}
+
+.pokemon-bug {
+    background-color: var(--bug-bg);
+    color: var(--bug-text);
+    border: 2px solid var(--bug);
+}
+
+.pokemon-rock {
+    background-color: var(--rock-bg);
+    color: var(--rock-text);
+    border: 2px solid var(--rock);
+}
+
+.pokemon-ghost {
+    background-color: var(--ghost-bg);
+    color: var(--ghost-text);
+    border: 2px solid var(--ghost);
+}
+
+.pokemon-dragon {
+    background-color: var(--dragon-bg);
+    color: var(--dragon-text);
+    border: 2px solid var(--dragon);
+}
+
+.pokemon-dark {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+    border: 2px solid var(--dark);
+}
+
+.pokemon-steel {
+    background-color: var(--steel-bg);
+    color: var(--steel-text);
+    border: 2px solid var(--steel);
+}
+
+.pokemon-fairy {
+    background-color: var(--fairy-bg);
+    color: var(--fairy-text);
+    border: 2px solid var(--fairy);
+}
